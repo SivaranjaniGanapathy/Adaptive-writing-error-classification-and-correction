@@ -96,9 +96,36 @@ The final notebook cell provides a Gradio interface for entering a sentence and 
 
 Python, pandas, NumPy, NLTK, scikit-learn, imbalanced-learn, spaCy, Matplotlib, Seaborn, Gradio, XGBoost, LightGBM and CatBoost.
 
-## Dataset and Reproducibility
+## Dataset
 
-The notebook uses a CSV derived from the NUS Corpus of Learner English (NUCLE). The dataset is not included. Obtain it through authorized access and prepare the expected `nucle_dataset.csv` before running the notebook. The notebook also requires NLTK resources and the spaCy English model `en_core_web_sm`. The dependency list is based on imports; exact tested package versions were not supplied.
+This project uses the NUS Corpus of Learner English (NUCLE), developed by the National University of Singapore for grammatical error detection and correction research.
+
+### Dataset Overview
+
+| Attribute | Details |
+|---|---|
+| Dataset | NUS Corpus of Learner English (NUCLE) |
+| Total records | 79,797 |
+| Annotated error records | 44,482 |
+| Records without annotated errors | 35,315 |
+| Original error categories | 28 |
+| Target classification categories | Grammar, Preposition, Collocation |
+| Data format | CSV |
+
+The dataset contains four attributes: `sentence`, `span`, `error_type`, and `correction`.
+
+### Dataset Availability
+
+The dataset is not included in this repository due to the NUS licensing and redistribution restrictions. Researchers can obtain the original corpus through the official sources, subject to the applicable licensing agreement.
+
+- [Official NUCLE Dataset](https://www.comp.nus.edu.sg/~nlp/corpora.html)
+- [NUCLE on Hugging Face](https://huggingface.co/datasets/nusnlp/NUCLE)
+
+The original corpus must be preprocessed into the CSV format expected by the project notebook.
+
+### Dataset Reference
+
+Dahlmeier, D., Ng, H. T., & Wu, S. M. (2013). *Building a Large Annotated Corpus of Learner English: The NUS Corpus of Learner English.* Proceedings of the Eighth Workshop on Innovative Use of NLP for Building Educational Applications, pp. 22–31.
 
 ## Limitations and Future Work
 
