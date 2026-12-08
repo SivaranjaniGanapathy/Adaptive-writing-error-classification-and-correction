@@ -1,0 +1,13 @@
+pandas
+numpy
+nltk
+matplotlib
+seaborn
+scikit-learn
+imbalanced-learn
+scipy
+xgboost
+lightgbm
+catboost
+spacy
+gradio
