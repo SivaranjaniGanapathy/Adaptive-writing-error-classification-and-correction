@@ -117,4 +117,4 @@ The notebook uses a CSV derived from the NUS Corpus of Learner English (NUCLE). 
 
 ## Acknowledgements
 
-NUCLE corpus creators and the open-source NLP and machine learning libraries used in the project. Add any applicable research-paper citations, institutional credits and team acknowledgements before publication.
+NUCLE corpus creators and the open-source NLP and machine learning libraries used in the project.
